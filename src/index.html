@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IJS AGROALLIED AND FARM MULTI-LINKS LTD</title>    
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Imperial+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.1/css/all.min.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+     :root {
+      --primary-green: #2e7d32;
+      --light-green: #e8f5e9;
+      --dark-green: #1b5e20;
+      --accent-yellow: #ffeb3b;
+      --text-dark: #333;
+      --text-light: #f8f9fa;
+      --background-light: #faf7d3;
+    }
+
+    .my-header {
+        background-color: rgba(0, 0, 0, 0.805);
+    }
+    .End-of-Section::after{
+      content: '';
+      position: absolute;
+      bottom: 0.1%;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary-green), var(--accent-yellow));
+      border-radius: 2px;
+    }
+    
+
+
+/* hero */
+     .hero-title::after {
+      content: '';
+      position: absolute;
+      bottom: 50%;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary-green), var(--accent-yellow));
+      border-radius: 2px;
+    }
+    
+
+
+.carousel-caption {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        .carousel-item.active .carousel-caption {
+            opacity: 1;
+            transform: translateY(0);
+            transition-delay: 0.3s;
+        }
+        
+        .text-shadow {
+            text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+        }
+       
+        body {
+            font-family: 'Montserrat';
+        }
+        header {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+        }
+
+        .hero-text {
+            z-index: 2;
+        }
+
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, #000 100%);
+            z-index: 1;
+        }
+
+.carousel-header {
+  font-family: "Imperial Script", cursive;
+  font-size: 8rem;
+  font-style: normal;
+}
+
+
+
+.nav-link {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 5px;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 25%;
+  width: 50%;
+  height: 2px;
+  background-color: rgb(255, 157, 0);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+
+.nav-link:hover::after {
+  transform: scaleX(1);
+}
+
+
+
+ /* Fade-up animation for cards */
+ @keyframes fadeUp {
+        from {
+            opacity: 0;
+            transform: translateY(40px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    .fade-up {
+        opacity: 0;
+        transform: translateY(80px);
+        transition: opacity 0.30s cubic-bezier(0.23, 1, 0.32, 1), transform 0.30s cubic-bezier(0.23, 1, 0.32, 1);
+        will-change: opacity, transform;
+    }
+    .fade-up.visible {
+        opacity: 1;
+        transform: translateY(0);
+        animation: fadeUp 0.30s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+    }
+
+    .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  will-change: transform;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  z-index: 2;
+}
+
+.view-btn {
+    margin: 50px;
+      background-color: #28a745;
+      color: white;
+      border: none;
+      padding: 20px 30px;
+      font-size: 17px;
+      font-weight: 500;
+      letter-spacing: 2px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(46, 125, 50, 0.4);
+    }
+
+    .view-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(46, 125, 50, 0.6);
+      color: white;
+    }
+
+    .view-btn i {
+      transition: transform 0.3s ease;
+    }
+
+    .view-btn:hover i {
+      transform: translateX(5px);
+    }
+
+
+     /* Footer */
+    .footer {
+      background-color: var(--dark-green);
+      color: white;
+      padding: 4rem 0 2rem;
+    }
+
+    .footer-logo {
+      font-family: 'Georgia', serif;
+      font-weight: 700;
+      font-size: 1.8rem;
+      color: white;
+      margin-bottom: 1.5rem;
+      display: inline-block;
+    }
+
+    .footer-logo i {
+      color: var(--accent-yellow);
+      margin-right: 10px;
+    }
+
+    .footer-text {
+      opacity: 0.8;
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .footer-links-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      color: white;
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.8);
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: white;
+      padding-left: 5px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 15px;
+      margin-top: 1.5rem;
+    }
+
+    .social-link {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      transition: all 0.3s ease;
+    }
+
+    .social-link:hover {
+      background-color: var(--accent-yellow);
+      color: var(--text-dark);
+      transform: translateY(-3px);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 2rem;
+      margin-top: 3rem;
+      text-align: center;
+      opacity: 0.7;
+      font-size: 0.875rem;
+    }
+
+  
+    
+    /* UPDATED CARD STYLES FOR PORTRAIT IMAGES */
+    .card-container {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      height: 100%; /* Ensure full height */
+    }
+    
+    .card-img-container {
+      height: 320px; /* Increased height for portrait images */
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #f8f9fa; /* Light background for portrait images */
+    }
+    
+    .card-img-top {
+      width: auto;
+      height: 100%;
+      object-fit: contain; /* Changed to contain for portrait images */
+      transition: transform 0.5s ease;
+    }
+    
+    .card-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(46, 125, 50, 0.9);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+    
+    .card-container:hover .card-overlay {
+      opacity: 1;
+    }
+    
+    .card-container:hover .card-img-top {
+      transform: scale(1.05); /* Slightly reduced scale for better fit */
+    }
+    
+    .overlay-title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+    
+    .overlay-text {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+    }
+    
+    .overlay-btn {
+      background-color: transparent;
+      border: 2px solid white;
+      color: white;
+      padding: 10px 25px;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+    }
+    
+    .overlay-btn:hover {
+      background-color: white;
+      color: var(--primary-green);
+    }
+    
+    /* Card body adjustments for better spacing */
+    
+    .card-body {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background-color: white;
+    }
+    
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 2px;
+      text-align: center;
+    }
+    
+    .card-text {
+      color: #666;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    /* Custom styles for the feed section */
+    .feeds-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+      text-align: center;
+      padding: 20px;
+    }
+    
+    .feeds-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #333;
+      margin-bottom: 0;
+      border-bottom: var(--accent-yellow) 4px solid ;
+    }
+
+</style>
+</head>
+<body>
+    
+    <header class="my-header py-2 fixed-top">
+        <nav class="navbar navbar-expand-lg navbar-dark ">
+            <div class="container">
+                <div data-aos="fade-right" data-aos-duration="700">
+                <img src="/src/img/ijs logo.png" style="width: 90px; padding-right: 15px;" alt="logo">
+                <a class="navbar-brand fw-bold text-warning" href="#" style="font-size: x-large;" >IJS AGROALLIED & FARM MULTI-LINKS LTD</a>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse fs-5" id="navbarNav" data-aos="fade-down" data-aos-duration="700">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                About Us
+                            </a>
+                            <ul class="dropdown-menu fs-5">
+                                <li><a class="dropdown-item" href="#">Our Farm</a></li>
+                                <li><a class="dropdown-item" href="#">Management Team</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/src/whatwedo.html">What We Do</a>
+                        </li>
+                        <li class="nav-item">
+                            <a  href="#contactUs" class="nav-link">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Booking</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+<div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+    <div class="carousel-inner" style="height: 1000px;">
+        <div class="carousel-item active">
+            <div class="position-relative">
+                <img src="/src/img/boiler chick.avif" class="d-block w-100" style="height: 1000px; object-fit: cover;" alt="Travel Image 1">
+                <div class="hero-text carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+                    <h2 class=" carousel-header display-4 text-white text-shadow mb-5">Welcome to </h2>
+                    <h1 class="hero-title">IJS AGROALLIED AND FARM MULTI-LINKS LTD</h1>
+                    <p class="lead text-white text-shadow mb-4">Your one-stop shop for quality poultry supplies and pet care products</p>
+                </div>
+                 <div class="hero-overlay position-absolute top-0 start-0 w-100 h-100"></div>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <div class="position-relative">
+                <img src="/src/img/Screenshot_2025-09-10-14-00-58-657_com.miui.mediaviewer-edit.jpg" class="d-block w-100" style="height: 1000px; object-fit: cover;" alt="Travel Image 2">
+                <div class="hero-text carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+                    <h2 class=" carousel-header display-4 text-white text-shadow mb-5">Welcome to </h2>
+                    <h1 class="hero-title">IJS AGROALLIED AND FARM MULTI-LINKS LTD</h1>
+                    <p class="lead text-white text-shadow mb-4">Your one-stop shop for quality poultry supplies and pet care products</p>
+                </div>
+                <div class="hero-overlay position-absolute top-0 start-0 w-100 h-100"></div>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <div class="position-relative">
+                <img src="/src/img/356fa1_52533ceaf65b4bcb9b57f201d0640c14~mv2.avif" class="d-block w-100" style="height: 1000px; object-fit: cover;" alt="Travel Image 2">
+                 <div class="hero-text carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+                    <h2 class=" carousel-header display-4 text-white text-shadow mb-5">Welcome to </h2>
+                    <h1 class="hero-title">IJS AGROALLIED AND FARM MULTI-LINKS LTD</h1>
+                    <p class="lead text-white text-shadow mb-4">Your one-stop shop for quality poultry supplies and pet care products</p>
+                </div>
+                <div class="hero-overlay position-absolute top-0 start-0 w-100 h-100"></div>
+            </div>
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+
+    <!-- End of Hero Section -->
+    <!-- Poultry Feed -->
+
+    <div id="feeds" style="position: relative;  background-color: var(--background-light); padding: 50px 0;"> 
+        <div class="container my-5">
+            <div class="row g-5">
+                <!-- Left side - Feeds Section -->
+                <div class="col-lg-4">
+                    <div class="feeds-content" data-aos="fade-up" data-aos-easing="linear" data-aos-duration="900">
+                        <h2 class="feeds-title">Chicken Feeds</h2>
+                    </div>
+                    
+                </div>
+                
+                <!-- Right side - Cards -->
+                <div class="col-lg-8">
+                    <div class="row g-4">
+                        <!-- First card -->
+                        <div class="col-md-12">
+                            <div class="card-container shadow-sm fade-up h-100" style="animation-delay:0.1s">
+                                <div class="card-img-container">
+                                    <img src="/src/img/combine chicken feed.jpg" class="card-img-top" alt="Broiler Feed">
+                                </div>
+                                <div class="card-overlay">
+                                    <h3 class="overlay-title">Broiler Feed</h3>
+                                    <p class="overlay-text">High-protein feed for rapid broiler growth and healthy meat production. Available in super starter, starter, and finisher variants.</p>
+                                    <button class="overlay-btn">Learn More</button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Broiler Feed</h5>
+                                    <p class="card-text">High-protein feed for rapid broiler growth and healthy meat production.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Second and third cards -->
+                        <div class="col-md-6">
+                            <div class="card-container shadow-sm fade-up h-100" style="animation-delay:0.2s">
+                                <div class="card-img-container">
+                                    <img src="/src/img/LAYER.jpg" class="card-img-top" alt="Layer Feed">
+                                </div>
+                                <div class="card-overlay">
+                                    <h3 class="overlay-title">Layer Feed</h3>
+                                    <p class="overlay-text">Balanced nutrition for optimal egg production and shell quality. Suitable for all laying hens.</p>
+                                    <button class="overlay-btn">Learn More</button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Layer Feed</h5>
+                                    <p class="card-text">Balanced nutrition for optimal egg production and shell quality.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <div class="card-container shadow-sm fade-up h-100" style="animation-delay:0.3s">
+                                <div class="card-img-container">
+                                    <img src="/src/img/PLUS.jpg" class="card-img-top" alt="Chick Starter">
+                                </div>
+                                <div class="card-overlay">
+                                    <h3 class="overlay-title">Chick Starter</h3>
+                                    <p class="overlay-text">Specially formulated for chicks to ensure healthy growth and immunity from day one.</p>
+                                    <button class="overlay-btn">Learn More</button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Chick Starter</h5>
+                                    <p class="card-text">Specially formulated for chicks to ensure healthy growth and immunity.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="End-of-Section"></div>
+    </div>
+
+    <!-- Drugs Section -->
+
+    <div id="drugs" style="position: relative; background-color: var(--background-light); padding: 50px 0;"> 
+        <div class="container my-5">
+            <div class="row g-5">
+                
+                <!-- Right side - Cards -->
+                <div class="col-lg-8">
+                    <div class="row g-4">
+                        <!-- First card -->
+                        <div class="col-md-12">
+                            <div class="card-container shadow-sm fade-up h-100" style="animation-delay:0.1s">
+                                <div class="card-img-container">
+                                    <img src="/src/img/ANTIBIOTIC.jpg" class="card-img-top" alt="Antibiotics">
+                                </div>
+                                <div class="card-overlay">
+                                    <h3 class="overlay-title">Antibiotics</h3>
+                                    <p class="overlay-text">Our broad-spectrum antibiotics effectively treat bacterial infections in poultry. They help prevent disease spread and reduce mortality rates in your flock.</p>
+                                    <button class="overlay-btn">Learn More</button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Antibiotics</h5>
+                                    <p class="card-text">Wide range of antibiotics for disease prevention and treatment in poultry.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Second and third cards -->
+                        <div class="col-md-6">
+                            <div class="card-container shadow-sm fade-up h-100" style="animation-delay:0.2s">
+                                <div class="card-img-container">
+                                    <img src="/src/img/VITAMIN.jpg" class="card-img-top" alt="Vitamins & Supplements">
+                                </div>
+                                <div class="card-overlay">
+                                    <h3 class="overlay-title">Vitamins & Supplements</h3>
+                                    <p class="overlay-text">Essential nutrients to boost immunity, improve growth rates, and enhance egg production in your poultry.</p>
+                                    <button class="overlay-btn">Learn More</button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Vitamins & Supplements</h5>
+                                    <p class="card-text">Essential vitamins and minerals to boost immunity and productivity in your flock.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <div class="card-container shadow-sm fade-up h-100" style="animation-delay:0.3s">
+                                <div class="card-img-container">
+                                    <img src="/src/img/VACCINES.jpg" class="card-img-top" alt="Vaccines">
+                                </div>
+                                <div class="card-overlay">
+                                    <h3 class="overlay-title">Vaccines</h3>
+                                    <p class="overlay-text">Protect your flock from common poultry diseases with our effective vaccination programs and products.</p>
+                                    <button class="overlay-btn">Learn More</button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Vaccines</h5>
+                                    <p class="card-text">Comprehensive vaccines for all poultry diseases, ensuring flock health and safety.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Left side - Drugs Section -->
+                <div class="col-lg-4">
+                    <div class="feeds-content" data-aos="fade-up" data-aos-easing="linear" data-aos-duration="900">
+                        <h2 class="feeds-title">Poultry Drugs & Medications</h2>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+         <div class="End-of-Section"></div>
+    </div>
+
+    <!-- Fish Section -->
+
+    <div id="fish" style="position: relative; background-color: rgb(255, 255, 255); padding: 50px 0;"> 
+        <div class="container my-5">
+            <div class="row g-5">
+                <!-- Left side - Fish Section -->
+                <div class="col-lg-4">
+                    <div class="feeds-content" data-aos="fade-up" data-aos-easing="linear" data-aos-duration="900">
+                        <h2 class="feeds-title">Fish Feeds</h2>
+                    </div>
+                </div>
+                
+                <!-- Right side - Cards -->
+                <div class="col-lg-8">
+                    <div class="row g-4">
+                        <!-- First card -->
+                        <div class="col-md-12">
+                            <div class="card-container shadow-sm fade-up h-100" style="animation-delay:0.1s">
+                                <div class="card-img-container">
+                                    <img src="/src/img/bc fish feed.jpg" class="card-img-top" alt="Floating Fish Feed">
+                                </div>
+                                <div class="card-overlay">
+                                    <h3 class="overlay-title">BLUE CROWN Floating Fish Feed</h3>
+                                    <p class="overlay-text">BLUE CROWN Premium is trusted for its excellent feed conversion ratio, making it a cost-effective and reliable choice for farmers aiming for maximum yield and fish health.</p>
+                                    <button class="overlay-btn">Learn More</button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Floating Fish Feed</h5>
+                                    <p class="card-text">BLUE CROWN Extruded Catfish Feed (Premium Product) is a top-tier floating feed designed to meet the nutritional demands of commercial catfish farming.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Second card -->
+                        <div class="col-md-12">
+                            <div class="card-container shadow-sm fade-up h-100" style="animation-delay:0.2s">
+                                <div class="card-img-container">
+                                    <img src="/src/img/eco float fish feed.jpg" class="card-img-top" alt="Sinking Fish Feed">
+                                </div>
+                                <div class="card-overlay">
+                                    <h3 class="overlay-title">ECO-FLOAT Floating Fish Feed</h3>
+                                    <p class="overlay-text"> ECO-FLOAT is enriched with essential proteins, amino acids, and energy sources that promote rapid weight gain and efficient feed conversion. Ideal for both juvenile and adult catfish, it floats well on water, making it easy to monitor feeding and reduce overfeeding.</p>
+                                    <button class="overlay-btn">Learn More</button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Sinking Fish Feed</h5>
+                                    <p class="card-text">ECO-FLOAT Extruded Catfish Feed is a high-quality, nutritionally balanced floating feed specially formulated to support healthy growth, strong immunity, and optimal performance in catfish farming.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+         <div class="End-of-Section"></div>
+    </div>
+
+    <!-- Dog Section -->
+
+    <div id="dogs" style="position: relative;  background-color: rgb(255, 255, 255); padding: 50px 0;"> 
+        <div class="container my-5">
+            <div class="row g-5">
+              
+                
+                <!-- Right side - Cards -->
+                <div class="col-lg-8">
+                    <div class="row g-4">
+                        <!-- First card -->
+                        <div class="col-md-12">
+                            <div class="card-container shadow-sm fade-up h-100" style="animation-delay:0.1s">
+                                <div class="card-img-container">
+                                    <img src="/src/img/dog 1.jpg" class="card-img-top" alt="Dog Feed">
+                                </div>
+                                <div class="card-overlay">
+                                    <h3 class="overlay-title">Dog Feed</h3>
+                                    <p class="overlay-text">High-quality, nutritious dog food for all breeds and ages, supporting healthy coats and strong bones.</p>
+                                    <button class="overlay-btn">Learn More</button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Dog Feed</h5>
+                                    <p class="card-text">High-quality, nutritious dog food for all breeds and ages.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Second and third cards -->
+                        <div class="col-md-6">
+                            <div class="card-container shadow-sm fade-up h-100" style="animation-delay:0.2s">
+                                <div class="card-img-container">
+                                    <img src="/src/img/dog 2.jpg" class="card-img-top" alt="Puppy Feed">
+                                </div>
+                                <div class="card-overlay">
+                                    <h3 class="overlay-title">Puppy Feed</h3>
+                                    <p class="overlay-text">Specially formulated puppy feed for healthy growth and development.</p>
+                                    <button class="overlay-btn">Learn More</button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Puppy Feed</h5>
+                                    <p class="card-text">Specially formulated puppy feed for healthy growth.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <div class="card-container shadow-sm fade-up h-100" style="animation-delay:0.3s">
+                                <div class="card-img-container">
+                                    <img src="/src/img/dog 3.jpg" class="card-img-top" alt="Dog Chains">
+                                </div>
+                                <div class="card-overlay">
+                                    <h3 class="overlay-title">Dog Chains & Accessories</h3>
+                                    <p class="overlay-text">Durable dog chains, collars, and accessories for all dog sizes and breeds.</p>
+                                    <button class="overlay-btn">Learn More</button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Dog Chains & Accessories</h5>
+                                    <p class="card-text">Durable dog chains, collars, and accessories.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                  <!-- Left side - Dogs Section -->
+                <div class="col-lg-4">
+                    <div class="feeds-content" data-aos="fade-up" data-aos-easing="linear" data-aos-duration="900">
+                        <h2 class="feeds-title">Pet Store</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+         <div class="End-of-Section"></div>
+    </div>
+            
+<!-- view our products -->
+    <div class="text-center mt-4 animate-on-scroll animated" style="transition-delay: 0.8s;">
+      <a href="/src/products.html"><button class="view-btn">
+        VIEW ALL PRODUCTS
+        <i class="fas fa-arrow-right"></i>
+      </button></a>
+    </div>
+
+
+      <!-- contact us -->
+      <section id="contactUs" class="py-5">
+        <div class="container">
+    <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h6 style="font-size: 12px; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 20px; color: #666; font-weight: 400;">Get In Touch</h6>
+                    <h2 style="font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 700; margin-bottom: 30px;">Contact Us</h2>
+                    <div style="width: 40px; height: 1px; background-color: #000; margin: 0 auto 50px;"></div>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                  
+                     <form id="contactForm" action="https://formsubmit.co/tejiriwinner@gmail.com" method="POST" enctype="multipart/form-data">
+                        <div class="row">
+                            <div class="col-md-6" style="margin-bottom: 24px;">
+                                <input type="text" name="name" placeholder="Name" required="" style="width: 100%; padding: 15px; border-radius: 0; border: 1px solid #ddd; background-color: #fafafa; box-sizing: border-box; font-family: 'Montserrat', sans-serif; font-size: 18px;">
+                            </div>
+                            <div class="col-md-6" style="margin-bottom: 24px;">
+                                <input type="email" name="email" placeholder="Email" required="" style="width: 100%; padding: 15px; border-radius: 0; border: 1px solid #ddd; background-color: #fafafa; box-sizing: border-box; font-family: 'Montserrat', sans-serif; font-size: 18px;">
+                            </div>
+                        </div>
+                        <div style="margin-bottom: 24px;">
+                            <input type="text" name="product" placeholder="Title" required="" style="width: 100%; padding: 15px; border-radius: 0; border: 1px solid #ddd; background-color: #fafafa; box-sizing: border-box; font-family: 'Montserrat', sans-serif; font-size: 18px;">
+                        </div>
+                        <div style="margin-bottom: 24px;">
+                            <textarea name="message" rows="5" placeholder="Message" required="" style="width: 100%; padding: 15px; border-radius: 0; border: 1px solid #ddd; background-color: #fafafa; box-sizing: border-box; font-family: 'Montserrat', sans-serif; font-size: 18px;"></textarea>
+                        </div>
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_next" value="">
+                        <div style="text-align: center;">
+                            <button type="submit" style="background-color: #28a745; color: #fff; border: none; padding: 15px 40px; font-size: 17px; letter-spacing: 3px; text-transform: uppercase; cursor: pointer; font-family: 'Montserrat', sans-serif;">SEND MESSAGE</button>
+                        </div>
+                    </form>
+                    <!-- Success Message for Contact Form -->
+                    <div id="successMessage" class="alert alert-success fade show" role="alert" style="display:none; text-align:center; margin-top:20px; font-weight:600; font-size: 1.1rem; border-radius: 8px;">
+                        <div style="font-size: 2.5rem; margin-bottom: 10px;">
+                            <i class="bi bi-check-circle-fill" style="color: #28a745; animation: pop 0.5s;"></i>
+                        </div>
+                        Thank you! Your message has been sent.<br>
+                        We appreciate your interest and will get back to you soon.
+                    </div>
+                    <script>
+                    // Show success message after form submission
+                    document.getElementById('contactForm').onsubmit = function(e) {
+                        // Optional: Uncomment next line to prevent redirect for demo/testing
+                        e.preventDefault();
+
+                        setTimeout(function() {
+                            var msg = document.getElementById('successMessage');
+                            msg.style.display = 'block';
+                            msg.classList.add('show');
+                            // Auto-hide after 5 seconds
+                            setTimeout(function() {
+                                msg.classList.remove('show');
+                                msg.style.display = 'none';
+                            }, 5000);
+                        }, 500);
+                    };
+                    </script>
+                </div>
+            </div>
+            </div>
+            </section>
+            
+
+   
+
+    <!-- Footer -->
+
+    <footer class="footer" id="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-5 mb-lg-0">
+            <img src="/pics/ijs logo.png" alt="" style="width: 100px;">
+          <a href="#" class="footer-logo">
+             IJS AGROALLIED <br> & FARMS MULTI-LINKS LTD.
+          </a>
+          <p class="footer-text">Supplying quality feeds, drugs, and accessories for poultry, fish, and dogs. Your satisfaction is our priority.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        
+        <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+          <h4 class="footer-links-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#feeds">Chicken Feeds</a></li>
+            <li><a href="#drugs">Poultry Drugs</a></li>
+            <li><a href="#fish">Fish Feeds</a></li>
+            <li><a href="#dogs">Dog Feeds & Chains</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+          <h4 class="footer-links-title">About</h4>
+          <ul class="footer-links">
+            <li><a href="">Our Story</a></li>
+            <li><a href="">Our Farm</a></li>
+            <li><a href="">Testimonials</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+          <h4 class="footer-links-title">Help</h4>
+          <ul class="footer-links">
+            <li><a href="">FAQ</a></li>
+            <li><a href="#contactUs">Contact Us</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-2 col-md-4">
+          <h4 class="footer-links-title">Contact</h4>
+          <ul class="footer-links">
+            <li><i class="fas fa-map-marker-alt me-2"></i> 12 Farm Rd, Nigeria</li>
+            <li><i class="fas fa-phone me-2"></i> (+234) ***********</li>
+            <li><i class="fas fa-envelope me-2"></i> ijsagroallied@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 IJS AGROALLIED AND FARMS MULTI-LINKS LTD. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+    
+<script>
+     document.addEventListener("DOMContentLoaded", function() {
+        const fadeUps = document.querySelectorAll('.fade-up');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.50 });
+        fadeUps.forEach(el => observer.observe(el));
+    });
+
+</script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+</body>
+</html>

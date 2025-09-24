@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">">
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Imperial+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.1/css/all.min.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+       
+<style>
+
+   :root {
+      --primary-green: #2e7d32;
+      --light-green: #e8f5e9;
+      --dark-green: #1b5e20;
+      --accent-yellow: #ffeb3b;
+      --text-dark: #333;
+      --text-light: #f8f9fa;
+    }
+
+      body {
+            font-family: 'Montserrat';
+        }
+
+    /* nav */
+  .nav-link {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 5px;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 25%;
+  width: 50%;
+  height: 2px;
+  background-color: rgb(255, 157, 0);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+
+.nav-link:hover::after {
+  transform: scaleX(1);
+}
+
+
+ /* Animations */
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-on-scroll {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.6s ease;
+    }
+
+    .animate-on-scroll.animated {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Footer */
+    .footer {
+      background-color: var(--dark-green);
+      color: white;
+      padding: 4rem 0 2rem;
+    }
+
+    .footer-logo {
+      font-family: 'Georgia', serif;
+      font-weight: 700;
+      font-size: 1.8rem;
+      color: white;
+      margin-bottom: 1.5rem;
+      display: inline-block;
+    }
+
+    .footer-logo i {
+      color: var(--accent-yellow);
+      margin-right: 10px;
+    }
+
+    .footer-text {
+      opacity: 0.8;
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .footer-links-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      color: white;
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.8);
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: white;
+      padding-left: 5px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 15px;
+      margin-top: 1.5rem;
+    }
+
+    .social-link {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      transition: all 0.3s ease;
+    }
+
+    .social-link:hover {
+      background-color: var(--accent-yellow);
+      color: var(--text-dark);
+      transform: translateY(-3px);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 2rem;
+      margin-top: 3rem;
+      text-align: center;
+      opacity: 0.7;
+      font-size: 0.875rem;
+    }
+</style>
+
+</head>
+
+<body>
+
+   <header class="bg-black py-2 fixed-top">
+        <nav class="navbar navbar-expand-lg navbar-dark ">
+            <div class="container">
+              <div data-aos="fade-right" data-aos-duration="700"> 
+                <img src="/src/img/ijs logo.png" style="width: 90px; padding-right: 15px;" alt="logo">
+                <a class="navbar-brand fw-bold text-warning" href="#" style="font-size: x-large;">IJS AGROALLIED & FARM MULTI-LINKS LTD</a>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse fs-5" id="navbarNav" data-aos="fade-up" data-aos-duration="700" >
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/src/index.html">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                About Us
+                            </a>
+                            <ul class="dropdown-menu fs-5">
+                                <li><a class="dropdown-item" href="#">Our Farm</a></li>
+                                <li><a class="dropdown-item" href="#">Management Team</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/src/whatwedo.html">What We Do</a>
+                        </li>
+                        <li class="nav-item">
+                            <a  href="#contactUs" class="nav-link">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Booking</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+  <section class="py-5 text-center mt-5" style="background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);">
+    <div class="container py-5">
+      <h1 class="display-4 fw-bold mb-4" data-aos="fade-down"  data-aos-duration="700">Ijs Agroallied Shop</h1>
+      <p class="lead mb-5" data-aos="fade-up"  data-aos-duration="700"> Supplying quality feeds, drugs, and accessories for poultry, fish, and dogs. Your satisfaction is our priority.</p>
+      <div class="input-group mx-auto" data-aos="fade-up" style="max-width: 700px; height: 60px;">
+        <input type="text" class="form-control" placeholder="Search for poultry products..." style="border-radius: 50px 0 0 50px;">
+        <button class="btn" style="background-color: #2e7d32; color: white; border-radius: 0 50px 50px 0;"><i class="fas fa-search"></i></button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Shop Categories Section -->
+  <section id="categories" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold" style="font-size: 2.5rem; position: relative; display: inline-block; left: 50%; transform: translateX(-50%);">
+        Shop Categories
+        <span style="position: absolute; bottom: -10px; left: 0; width: 100%; height: 4px; background: linear-gradient(90deg, #2e7d32, #ffeb3b);"></span>
+      </h2>
+
+      <div class="row g-4">
+        <!-- FEED Category -->
+        <div class="col-md-4 animate-on-scroll" style="transform: translateY(30px);">
+          <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+            <div class="position-relative overflow-hidden" style="height: 450px;">
+              <img src="/src/img/PLUS.jpg" class="card-img-top h-100 w-100" style="object-fit: cover; transition: transform 0.5s ease;">
+            </div>
+            <div class="card-body text-center">
+              <h3 class="card-title fw-bold">Ultima Special</h3>
+              <p class="text-muted">Ultima Starter boosts early chick growth. It supports strong immunity.Perfect for day-old broilers.  </p>
+               <p class="fw-bold fs-4 text-success">₦22,500.00 <span class="text-muted fs-6"></span></p>
+              <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+     
+        <div class="col-md-4 animate-on-scroll" style="transform: translateY(30px); transition-delay: 0.1s;">
+          <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+            <div class="position-relative overflow-hidden" style="height: 450px;">
+              <img src="/src/img/STARTER.jpg" class="card-img-top h-100 w-100" style="object-fit: cover; transition: transform 0.5s ease;">
+            </div>
+            <div class="card-body text-center">
+              <h3 class="card-title fw-bold">Ultima Starter</h3>
+              <p class="text-muted">Ultima Starter Broiler Feed is rich in protein for early chick growth.</p>
+               <p class="fw-bold fs-4 text-success">₦22,500.00 <span class="text-muted fs-6"></span></p>
+              <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+         <!-- cart-->
+        <div class="col-md-4 animate-on-scroll" style="transform: translateY(30px); transition-delay: 0.2s;">
+          <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+            <div class="position-relative overflow-hidden" style="height: 450px;">
+              <img src="/src/img/ultima-broiler-starter-e1586854176186.jpg" class="card-img-top h-100 w-100" style="object-fit: cover; transition: transform 0.5s ease;">
+            </div>
+            <div class="card-body text-center">
+              <h3 class="card-title fw-bold">Ultima Super Starter</h3>
+              <p class="text-muted">Ultima Super Starter Feed is designed for broilers in their early stages. It provides high-quality protein for faster weight gain.</p>
+               <p class="fw-bold fs-4 text-success">₦20,000 - ₦22,000.00 <span class="text-muted fs-6"></span></p>
+              <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- cart-->
+        <div class="col-md-4 animate-on-scroll" style="transform: translateY(30px); transition-delay: 0.3s;">
+          <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+            <div class="position-relative overflow-hidden" style="height: 450px;">
+              <img src="/src/img/LAYER.jpg" class="card-img-top h-100 w-100" style="object-fit: cover; transition: transform 0.5s ease;">
+            </div>
+            <div class="card-body text-center">
+              <h3 class="card-title fw-bold">Layers Feed</h3>
+              <p class="text-muted">Layer Mash Feed boosts egg production. It strengthens eggshells. Rich in calcium and nutrients.  </p>
+               <p class="fw-bold fs-4 text-success">₦20,500.00 <span class="text-muted fs-6"></span></p>
+              <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+         <!-- cart-->
+        <div class="col-md-4 animate-on-scroll" style="transform: translateY(30px); transition-delay: 0.4s;">
+          <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+            <div class="position-relative overflow-hidden" style="height: 450px;">
+              <img src="/src/img/ultima finisher.jpg" class="card-img-top h-100 w-100" style="object-fit: cover; transition: transform 0.5s ease;">
+            </div>
+            <div class="card-body text-center">
+              <h3 class="card-title fw-bold">Ultima Finisher</h3>
+              <p class="text-muted">Ultima Finisher Broiler Feed supports final growth stages.It enhances meat quality and body weight.  </p>
+               <p class="fw-bold fs-4 text-success">₦20,000.00 <span class="text-muted fs-6"></span></p>
+              <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+         <!-- cart-->
+        <div class="col-md-4 animate-on-scroll" style="transform: translateY(30px); transition-delay: 0.5s;">
+          <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+            <div class="position-relative overflow-hidden" style="height: 250px;">
+              <img src="" class="card-img-top h-100 w-100" style="object-fit: cover; transition: transform 0.5s ease;">
+            </div>
+            <div class="card-body text-center">
+              <h3 class="card-title fw-bold">Chikun Starter</h3>
+              <p class="text-muted">Natural, refreshing drinks</p>
+               <p class="fw-bold fs-4 text-success">₦20,000 <span class="text-muted fs-6"></span></p>
+              <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">per kg</button>
+            </div>
+          </div>
+        </div>
+
+
+      
+        <h3 class="text-center mb-5 fw-bold" style="font-size: 2.5rem; position: relative; display: inline-block; left: 50%; transform: translateX(-50%); padding-top: 90px;">
+        HAPPY CHICKEN
+        <span style="position: absolute; bottom: -10px; left: 0; width: 100%; height: 4px; background: linear-gradient(90deg, #2e7d32, #ffeb3b);"></span>
+      </h3>
+
+        <!-- cart-->
+        <div class="col-md-4 animate-on-scroll" style="transform: translateY(30px); transition-delay: 0.6s;">
+          <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+            <div class="position-relative overflow-hidden" style="height: 450px;">
+              <img src="/src/img/happy turkey.jpg" class="card-img-top h-100 w-100" style="object-fit: cover; transition: transform 0.5s ease;">
+            </div>
+            <div class="card-body text-center">
+              <h3 class="card-title fw-bold">Happy Turkey</h3>
+              <p class="text-muted">Happy Turkey Feed is specially formulated for healthy turkey growth. </p>
+               <p class="fw-bold fs-4 text-success">₦26,000 Above <span class="text-muted fs-6">per kg</span></p>
+              <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+         <!-- cart-->
+        <div class="col-md-4 animate-on-scroll" style="transform: translateY(30px); transition-delay: 0.7s;">
+          <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+            <div class="position-relative overflow-hidden" style="height: 450px;">
+              <img src="/src/img/HAPPY PRE STARTER.jpg" class="card-img-top h-100 w-100" style="object-fit: cover; transition: transform 0.5s ease;">
+            </div>
+            <div class="card-body text-center">
+              <h3 class="card-title fw-bold">Happy Chicken Pre-Starter ELite +</h3>
+              <p class="text-muted">Happy Chicken Pre-Starter Elite+ is a high-quality feed designed for day-old chicks</p>
+               <p class="fw-bold fs-4 text-success">₦27,000 Above <span class="text-muted fs-6">per kg</span></p>
+              <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+         <!-- cart-->
+        <div class="col-md-4 animate-on-scroll" style="transform: translateY(30px); transition-delay: 0.8s;">
+          <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+            <div class="position-relative overflow-hidden" style="height: 450px;">
+              <img src="/src/img/HAPPY STARTER ELITE.jpg" class="card-img-top h-100 w-100" style="object-fit: cover; transition: transform 0.5s ease;">
+            </div>
+            <div class="card-body text-center">
+              <h3 class="card-title fw-bold">Happy Chicken Starter ELite +</h3>
+              <p class="text-muted">Happy Chicken Starter Elite+ is specially formulated for young chicks transitioning from pre-starter feed.</p>
+               <p class="fw-bold fs-4 text-success">₦27,000 Above <span class="text-muted fs-6">per kg</span></p>
+              <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+            </div>
+          </div>
+        </div>
+      
+<div class="row g-4 mt-4">
+  <!-- cart -->
+  <div class="col-md-4 animate-on-scroll">
+    <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+      <div class="position-relative overflow-hidden" style="height: 450px;">
+        <img src="/src/img/HAPPY CHICKEN PRE COMMERCIAL.jpg" class="card-img-top h-100 w-100" style="object-fit: cover;">
+      </div>
+      <div class="card-body text-center">
+        <h3 class="card-title fw-bold">Happy Chicken Pre-Stater Pellet Commercial</h3>
+        <p class="text-muted">Happy Chicken Pre-Starter Commercial feed is designed to give day-old chicks a healthy start. </p>
+        <p class="fw-bold fs-4 text-success">₦25,000.00 <span class="text-muted fs-6">per kg</span></p>
+        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- cart-->
+  <div class="col-md-4 animate-on-scroll">
+    <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+      <div class="position-relative overflow-hidden" style="height: 450px;">
+        <img src="/src/img/HAPPY STARTER CRUMBS.jpg" class="card-img-top h-100 w-100" style="object-fit: cover;">
+      </div>
+      <div class="card-body text-center">
+        <h3 class="card-title fw-bold">Happy Starter Crumbles</h3>
+        <p class="text-muted">Happy Starter Crumbles chicken feed is formulated to support chicks in their early growth stages</p>
+        <p class="fw-bold fs-4 text-success">₦20,000.00 <span class="text-muted fs-6">per kg</span></p>
+        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Organic Honey Category -->
+  <div class="col-md-4 animate-on-scroll">
+    <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+      <div class="position-relative overflow-hidden" style="height: 450px;">
+        <img src="/src/img/HAPPY STARTER COMMERCIAL.jpg" class="card-img-top h-100 w-100" style="object-fit: cover;">
+      </div>
+      <div class="card-body text-center">
+        <h3 class="card-title fw-bold">Happy CHicken Starter Pellet Commercial</h3>
+        <p class="text-muted">Happy Chicken Starter Pellet Commercial is a nutritious feed for young chicks, promoting healthy growth and strong immunity</p>
+        <p class="fw-bold fs-4 text-success">₦25,000.00 <span class="text-muted fs-6">per kg</span></p>
+        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+      </div>
+    </div>
+  </div>
+
+
+
+  <h3 class="text-center mb-5 fw-bold" style="font-size: 2.5rem; position: relative; display: inline-block; left: 50%; transform: translateX(-50%); padding-top: 90px;">
+        POULTRY DRUGS
+        <span style="position: absolute; bottom: -10px; left: 0; width: 100%; height: 4px; background: linear-gradient(90deg, #2e7d32, #ffeb3b);"></span>
+      </h3>
+
+  <!-- drug cart -->
+  <div class="col-md-4 animate-on-scroll">
+    <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+      <div class="position-relative overflow-hidden" style="height: 450px;">
+        <img src="/src/img/VITIMIN 1.jpg" class="card-img-top h-100 w-100" style="object-fit: cover;">
+      </div>
+      <div class="card-body text-center">
+        <h3 class="card-title fw-bold">Vitaconc</h3>
+        <p class="text-muted">Poultry vitamin drugs supplements that support bird growth, immunity, and productivity.</p>
+        <p class="fw-bold fs-4 text-success">₦1,000.00 <span class="text-muted fs-6">per pack</span></p>
+        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- drug cart -->
+  <div class="col-md-4 animate-on-scroll">
+    <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+      <div class="position-relative overflow-hidden" style="height: 450px;">
+        <img src="/src/img/VITAMIN 2.jpg" class="card-img-top h-100 w-100" style="object-fit: cover;" alt="Organic Cooking Oils">
+      </div>
+      <div class="card-body text-center">
+        <h3 class="card-title fw-bold">Multivite</h3>
+        <p class="text-muted">Poultry vitamin drugs supplements that support bird growth, immunity, and productivity.</p>
+        <p class="fw-bold fs-4 text-success">₦1,500<span class="text-muted fs-6">per pack</span></p>
+        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- drug cart -->
+  <div class="col-md-4 animate-on-scroll">
+    <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+      <div class="position-relative overflow-hidden" style="height: 450px;">
+        <img src="/src/img/VITAMIN 3.jpg" class="card-img-top h-100 w-100" style="object-fit: cover;">
+      </div>
+      <div class="card-body text-center">
+        <h3 class="card-title fw-bold">Nutricos Oral</h3>
+        <p class="text-muted">Poultry vitamin drugs supplements that support bird growth, immunity, and productivity.</p>
+        <p class="fw-bold fs-4 text-success">₦1,000<span class="text-muted fs-6">per bottle</span></p>
+        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- drug cart -->
+  <div class="col-md-4 animate-on-scroll">
+    <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+      <div class="position-relative overflow-hidden" style="height: 450px;">
+        <img src="/src/img/ANTIBIOTIC 1.jpg" class="card-img-top h-100 w-100" style="object-fit: cover;">
+      </div>
+      <div class="card-body text-center">
+        <h3 class="card-title fw-bold">Nutristress Oral</h3>
+        <p class="text-muted">Poultry antibiotics fight bacterial infections in birds. Improve health and boost growth. </p>
+        <p class="fw-bold fs-4 text-success">₦1,000<span class="text-muted fs-6">per bottle</span></p>
+        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- drug cart-->
+  <div class="col-md-4 animate-on-scroll">
+    <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+      <div class="position-relative overflow-hidden" style="height: 450px;">
+      <img src="/src/img/ANTIBIOTIC 2.jpg" class="card-img-top h-100 w-100" style="object-fit: cover;">
+      </div>
+      <div class="card-body text-center">
+        <h3 class="card-title fw-bold">Diclosol</h3>
+        <p class="text-muted">Poultry antibiotics fight bacterial infections in birds. Improve health and boost growth.</p>
+        <p class="fw-bold fs-4 text-success">₦1,500 <span class="text-muted fs-6">per pack</span></p>
+        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- drug cart -->
+  <div class="col-md-4 animate-on-scroll">
+    <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+      <div class="position-relative overflow-hidden" style="height: 450px;">
+        <img src="/src/img/antibiotic 3.jpg" class="card-img-top h-100 w-100" style="object-fit: cover;">
+      </div>
+      <div class="card-body text-center">
+        <h3 class="card-title fw-bold">Dee Zog</h3>
+        <p class="text-muted">Poultry antibiotics fight bacterial infections in birds. Improve health and boost growth.</p>
+        <p class="fw-bold fs-4 text-success">₦2,000<span class="text-muted fs-6">per pack</span></p>
+        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- drug cart -->
+  <div class="col-md-4 animate-on-scroll">
+    <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+      <div class="position-relative overflow-hidden" style="height: 450px;">
+        <img src="/src/img/antibiotic 4.jpg" class="card-img-top h-100 w-100" style="object-fit: cover;">
+      </div>
+      <div class="card-body text-center">
+        <h3 class="card-title fw-bold">Oivorycox</h3>
+        <p class="text-muted">Poultry antibiotics fight bacterial infections in birds. Improve health and boost growth.</p>
+        <p class="fw-bold fs-4 text-success">₦1,500 <span class="text-muted fs-6">per pack</span></p>
+        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- drug cart -->
+  <div class="col-md-4 animate-on-scroll">
+    <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+      <div class="position-relative overflow-hidden" style="height: 450px;">
+        <img src="/src/img/antibiotic 5.jpg" class="card-img-top h-100 w-100" style="object-fit: cover;">
+      </div>
+      <div class="card-body text-center">
+        <h3 class="card-title fw-bold">Coccifor</h3>
+        <p class="text-muted">Poultry antibiotics fight bacterial infections in birds. Improve health and boost growth.</p>
+        <p class="fw-bold fs-4 text-success">₦2,500<span class="text-muted fs-6">per item</span></p>
+        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Organic Frozen Foods Category -->
+  <div class="col-md-4 animate-on-scroll">
+    <div class="card h-100 border-0 shadow-sm overflow-hidden" style="transition: all 0.4s ease; border-radius: 15px;">
+      <div class="position-relative overflow-hidden" style="height: 450px;">
+        <img src="/src/img/antibiotic 6.jpg" class="card-img-top h-100 w-100" style="object-fit: cover;">
+      </div>
+      <div class="card-body text-center">
+        <h3 class="card-title fw-bold">Amprococ</h3>
+        <p class="text-muted">Poultry antibiotics fight bacterial infections in birds. Improve health and boost growth.</p>
+        <p class="fw-bold fs-4 text-success">₦2,000<span class="text-muted fs-6">per pack</span></p>
+        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#orderModal">Order Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+  
+</div>
+  </div>
+    <!-- </div> -->
+  </section>
+
+   <!-- contact us -->
+      <section id="contactUs" class="py-5">
+        <div class="container">
+    <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h6 style="font-size: 12px; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 20px; color: #666; font-weight: 400;">Get In Touch</h6>
+                    <h2 style="font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 700; margin-bottom: 30px;">Contact Us</h2>
+                    <div style="width: 40px; height: 1px; background-color: #000; margin: 0 auto 50px;"></div>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                  
+                     <form id="contactForm" action="https://formsubmit.co/tejiriwinner@gmail.com" method="POST" enctype="multipart/form-data">
+                        <div class="row">
+                            <div class="col-md-6" style="margin-bottom: 24px;">
+                                <input type="text" name="name" placeholder="Name" required="" style="width: 100%; padding: 15px; border-radius: 0; border: 1px solid #ddd; background-color: #fafafa; box-sizing: border-box; font-family: 'Montserrat', sans-serif; font-size: 18px;">
+                            </div>
+                            <div class="col-md-6" style="margin-bottom: 24px;">
+                                <input type="email" name="email" placeholder="Email" required="" style="width: 100%; padding: 15px; border-radius: 0; border: 1px solid #ddd; background-color: #fafafa; box-sizing: border-box; font-family: 'Montserrat', sans-serif; font-size: 18px;">
+                            </div>
+                        </div>
+                        <div style="margin-bottom: 24px;">
+                            <input type="text" name="product" placeholder="Title" required="" style="width: 100%; padding: 15px; border-radius: 0; border: 1px solid #ddd; background-color: #fafafa; box-sizing: border-box; font-family: 'Montserrat', sans-serif; font-size: 18px;">
+                        </div>
+                        <div style="margin-bottom: 24px;">
+                            <textarea name="message" rows="5" placeholder="Message" required="" style="width: 100%; padding: 15px; border-radius: 0; border: 1px solid #ddd; background-color: #fafafa; box-sizing: border-box; font-family: 'Montserrat', sans-serif; font-size: 18px;"></textarea>
+                        </div>
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_next" value="">
+                        <div style="text-align: center;">
+                            <button type="submit" style="background-color: #28a745; color: #fff; border: none; padding: 15px 40px; font-size: 17px; letter-spacing: 3px; text-transform: uppercase; cursor: pointer; font-family: 'Montserrat', sans-serif;">SEND MESSAGE</button>
+                        </div>
+                    </form>
+                    <!-- Success Message for Contact Form -->
+                    <div id="successMessage" class="alert alert-success fade show" role="alert" style="display:none; text-align:center; margin-top:20px; font-weight:600; font-size: 1.1rem; border-radius: 8px;">
+                        <div style="font-size: 2.5rem; margin-bottom: 10px;">
+                            <i class="bi bi-check-circle-fill" style="color: #28a745; animation: pop 0.5s;"></i>
+                        </div>
+                        Thank you! Your message has been sent.<br>
+                        We appreciate your interest and will get back to you soon.
+                    </div>
+                </div>
+            </div>
+            </div>
+            </section>
+
+
+  </section>
+
+  <!-- Order Modal -->
+  <div class="modal fade" id="orderModal" tabindex="-1" aria-labelledby="orderModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="orderModalLabel">Place Your Order</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="orderForm" action="https://formsubmit.co/tejiriwinner@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New Order Request">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_next" value="https://....html">
+            
+            <div class="mb-3">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="name" name="name" required>
+            </div>
+            <div class="mb-3">
+              <label for="phone" class="form-label">Phone Number</label>
+              <input type="tel" class="form-control" id="phone" name="phone" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="email" name="email" required>
+            </div>
+            <div class="mb-3">
+              <label for="product" class="form-label">Product</label>
+              <input type="text" class="form-control" id="product" name="product" readonly>
+            </div>
+            <div class="mb-3">
+              <label for="quantity" class="form-label">Quantity</label>
+              <input type="number" class="form-control" id="quantity" name="quantity" min="1" value="1" required>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Additional Notes</label>
+              <textarea class="form-control" id="message" name="message" rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn-success w-100">Submit Order</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- footer -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-5 mb-lg-0">
+            <img src="/src/img/ijs logo.png" alt="" style="width: 100px;">
+          <a href="#" class="footer-logo">
+             IJS AGROALLIED <br> & FARMS MULTI-LINKS LTD.
+          </a>
+          <p class="footer-text">Supplying quality feeds, drugs, and accessories for poultry, fish, and dogs. Your satisfaction is our priority.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        
+        <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+          <h4 class="footer-links-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="/src/index.html#feeds">Chicken Feeds</a></li>
+            <li><a href="/src/index.html#drugs">Poultry Drugs</a></li>
+            <li><a href="/src/index.html#fish">Fish Feeds</a></li>
+            <li><a href="/src/index.html#dogs">Dog Feeds & Chains</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+          <h4 class="footer-links-title">About</h4>
+          <ul class="footer-links">
+            <li><a href="">Our Story</a></li>
+            <li><a href="">Our Farm</a></li>
+            <li><a href="">Testimonials</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+          <h4 class="footer-links-title">Help</h4>
+          <ul class="footer-links">
+            <li><a href="">FAQ</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="/src/index.html">Home</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-2 col-md-4">
+          <h4 class="footer-links-title">Contact</h4>
+          <ul class="footer-links">
+            <li><i class="fas fa-map-marker-alt me-2"></i> 12 Farm Rd, Nigeria</li>
+            <li><i class="fas fa-phone me-2"></i> (+234) ***********</li>
+            <li><i class="fas fa-envelope me-2"></i> ijsagroallied@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 IJS AGROALLIED AND FARMS MULTI-LINKS LTD. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+    
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+   <script>
+    // Navbar scroll effect
+    window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar-organic');
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // Scroll animation trigger
+    document.addEventListener('DOMContentLoaded', function() {
+      const animateElements = document.querySelectorAll('.animate-on-scroll');
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('animated');
+          }
+        });
+      }, {
+        threshold: 0.1
+      });
+      
+      animateElements.forEach(element => {
+        observer.observe(element);
+      });
+    });
+
+    // Add animation to elements when they come into view
+    const animateOnScroll = function() {
+      const elements = document.querySelectorAll('.animate-on-scroll');
+      
+      elements.forEach(element => {
+        const elementPosition = element.getBoundingClientRect().top;
+        const windowHeight = window.innerHeight;
+        
+        if (elementPosition < windowHeight - 100) {
+          element.classList.add('animated');
+        }
+      });
+    };
+
+    window.addEventListener('scroll', animateOnScroll);
+    animateOnScroll(); // Run once on page load
+  </script>
+
+  <script>
+    // Set product name in the form when order button is clicked
+    document.querySelectorAll('[data-bs-toggle="modal"]').forEach(button => {
+      button.addEventListener('click', function() {
+        const cardBody = this.closest('.card-body');
+        const productName = cardBody.querySelector('.card-title').textContent;
+        document.getElementById('product').value = productName;
+      });
+    });
+    
+  </script>
+ 
+ <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+    
+</body>
+</html>
